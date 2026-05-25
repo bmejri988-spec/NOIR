@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "accountTitle": "Account | NOIR",
+    "accountDescription": "Manage your profile and account settings.",
+    "registerTitle": "Create Account | NOIR",
+    "registerDescription": "Create your NOIR account.",
+    "loginTitle": "Sign In | NOIR",
+    "loginDescription": "Sign in to your NOIR account.",
+    "cartTitle": "Cart | NOIR",
+    "cartDescription": "Review the products in your bag.",
+    "newArrivalsTitle": "New Arrivals | NOIR",
+    "newArrivalsDescription": "Discover the latest NOIR drops.",
+    "productsTitle": "Products | NOIR",
+    "productsDescription": "Explore the full NOIR catalog.",
+    "productFallbackTitle": "Product | NOIR",
+    "productDescription": "Shop {name} from NOIR.",
+    "collectionTitle": "Collection | NOIR",
+    "collectionDescription": "Explore the {name} collection."
+  },
+  "accountPage": {
+    "eyebrow": "Account",
+    "title": "Your profile",
+    "signedInAs": "Signed in as {email}",
+    "shopProducts": "Shop products",
+    "signOut": "Sign out",
+    "profileTitle": "Profile details",
+    "profileDescription": "Keep your delivery and contact info up to date."
+  },
+  "registerPage": {
+    "eyebrow": "New customer",
+    "title": "Create your account",
+    "description": "Join NOIR to save your profile and check out faster.",
+    "signIn": "Sign in"
+  },
+  "loginPage": {
+    "eyebrow": "Welcome back",
+    "title": "Sign in",
+    "description": "Access your account to manage orders and your profile.",
+    "createAccount": "Create account"
+  },
+  "cart": {
+    "title": "Your bag",
+    "subtitle": "Review your selections",
+    "description": "Adjust quantities before checkout.",
+    "emptyTitle": "Your bag is empty",
+    "emptyDescription": "Add a few pieces and come back here.",
+    "shopProducts": "Shop products",
+    "collectionFallback": "Collection",
+    "each": "each",
+    "decreaseQty": "Decrease quantity",
+    "increaseQty": "Increase quantity",
+    "remove": "Remove item",
+    "summary": "Summary",
+    "items": "Items",
+    "subtotal": "Subtotal",
+    "checkoutSoon": "Checkout coming soon",
+    "confirmOrder": "Confirm order",
+    "confirmOrderDescription": "Review your delivery details before placing a pending order.",
+    "shippingDetails": "Delivery details",
+    "placeOrder": "Place order",
+    "placingOrder": "Placing order...",
+    "cancel": "Cancel",
+    "checkoutError": "Unable to place your order. Please try again.",
+    "orderPlaced": "Order confirmed",
+    "orderPlacedDescription": "Your order {orderId} has been sent to the admin queue as pending.",
+    "viewProfile": "View profile",
+    "completeProfile": "Complete profile",
+    "profileMissingTitle": "Complete your profile first",
+    "profileMissingDescription": "Add the required delivery details in your account before confirming this order.",
+    "fieldLabels": {
+      "first_name": "First name",
+      "last_name": "Last name",
+      "phone": "Phone",
+      "address_line_1": "Address line 1",
+      "city": "City",
+      "postal_code": "Postal code",
+      "country": "Country"
+    }
+  },
+  "productsPage": {
+    "eyebrowNew": "New arrivals",
+    "eyebrowAll": "Products",
+    "titleNew": "Latest releases",
+    "titleAll": "All products",
+    "descriptionNew": "Explore the newest additions to NOIR.",
+    "descriptionAll": "Browse every product currently available."
+  },
+  "collectionPage": {
+    "eyebrow": "Collection"
+  },
+  "productPage": {
+    "note1": "Tailored fit with breathable construction.",
+    "note2": "Pairs well with neutral and monochrome layers.",
+    "note3": "Made for repeat wear across seasons.",
+    "detailDispatchTitle": "Dispatch",
+    "detailDispatchBody": "Ships quickly with tracked delivery.",
+    "detailWearTitle": "Wear",
+    "detailWearBody": "Built for comfort through day-to-night wear.",
+    "detailStyleTitle": "Style",
+    "detailStyleBody": "Minimal design that integrates with your wardrobe.",
+    "newArrival": "New",
+    "categoryFallback": "Core",
+    "productBlurb": "{name} is designed with clean lines and durable finishing.",
+    "stylingNotes": "Styling notes",
+    "relatedTitle": "Related pieces",
+    "relatedSubtitle": "Complete the look",
+    "relatedDescription": "Pair this item with matching silhouettes from the same drop.",
+    "relatedCore": "Core"
+  },
+  "auth": {
+    "authError": "Unable to authenticate. Please try again.",
+    "checkEmail": "Check your email for next steps.",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "signIn": "Sign in",
+    "createAccount": "Create account",
+    "newHere": "New here?",
+    "alreadyHave": "Already have an account?",
+    "createAccountLink": "Create one",
+    "signInLink": "Sign in"
+  },
+  "addToBag": {
+    "add": "Add to bag",
+    "added": "Added"
+  },
+  "search": {
+    "aria": "Open product search",
+    "title": "Search products",
+    "description": "Find pieces by name or category.",
+    "placeholder": "Search products",
+    "collectionFallback": "Collection",
+    "empty": "No products found."
+  },
+  "accountForm": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "optional": "Optional",
+    "address1": "Address line 1",
+    "address2": "Address line 2",
+    "city": "City",
+    "state": "State / Region",
+    "postalCode": "Postal code",
+    "country": "Country",
+    "selectCountry": "Select a country",
+    "deliveryNote": "Delivery note",
+    "saved": "Profile saved",
+    "save": "Save profile"
+  },
+  "collectionBanner": {
+    "empty": "Collections will appear here soon."
+  },
+  "newsletter": {
+    "eyebrow": "Newsletter",
+    "title": "Stay in the loop",
+    "description": "Get drop alerts and styling updates.",
+    "placeholder": "Enter your email",
+    "subscribe": "Subscribe"
+  }
+}

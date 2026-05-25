@@ -1,0 +1,163 @@
+{
+  "metadata": {
+    "accountTitle": "Compte | NOIR",
+    "accountDescription": "Gerez votre profil et vos parametres.",
+    "registerTitle": "Creer un compte | NOIR",
+    "registerDescription": "Creez votre compte NOIR.",
+    "loginTitle": "Connexion | NOIR",
+    "loginDescription": "Connectez-vous a votre compte NOIR.",
+    "cartTitle": "Panier | NOIR",
+    "cartDescription": "Verifiez les produits de votre panier.",
+    "newArrivalsTitle": "Nouveautes | NOIR",
+    "newArrivalsDescription": "Decouvrez les dernieres sorties NOIR.",
+    "productsTitle": "Produits | NOIR",
+    "productsDescription": "Explorez tout le catalogue NOIR.",
+    "productFallbackTitle": "Produit | NOIR",
+    "productDescription": "Achetez {name} chez NOIR.",
+    "collectionTitle": "Collection | NOIR",
+    "collectionDescription": "Explorez la collection {name}."
+  },
+  "accountPage": {
+    "eyebrow": "Compte",
+    "title": "Votre profil",
+    "signedInAs": "Connecte en tant que {email}",
+    "shopProducts": "Voir les produits",
+    "signOut": "Se deconnecter",
+    "profileTitle": "Informations profil",
+    "profileDescription": "Gardez vos informations de livraison a jour."
+  },
+  "registerPage": {
+    "eyebrow": "Nouveau client",
+    "title": "Creez votre compte",
+    "description": "Rejoignez NOIR pour enregistrer votre profil.",
+    "signIn": "Se connecter"
+  },
+  "loginPage": {
+    "eyebrow": "Bon retour",
+    "title": "Connexion",
+    "description": "Accedez a votre compte pour gerer vos commandes.",
+    "createAccount": "Creer un compte"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "subtitle": "Verifiez vos selections",
+    "description": "Ajustez les quantites avant le paiement.",
+    "emptyTitle": "Votre panier est vide",
+    "emptyDescription": "Ajoutez des pieces pour continuer.",
+    "shopProducts": "Voir les produits",
+    "collectionFallback": "Collection",
+    "each": "unite",
+    "decreaseQty": "Diminuer la quantite",
+    "increaseQty": "Augmenter la quantite",
+    "remove": "Supprimer l'article",
+    "summary": "Resume",
+    "items": "Articles",
+    "subtotal": "Sous-total",
+    "checkoutSoon": "Paiement bientot disponible",
+    "confirmOrder": "Confirmer la commande",
+    "confirmOrderDescription": "Verifiez vos informations de livraison avant de creer une commande en attente.",
+    "shippingDetails": "Informations de livraison",
+    "placeOrder": "Passer la commande",
+    "placingOrder": "Commande en cours...",
+    "cancel": "Annuler",
+    "checkoutError": "Impossible de passer la commande. Reessayez.",
+    "orderPlaced": "Commande confirmee",
+    "orderPlacedDescription": "Votre commande {orderId} a ete envoyee a l'administration comme en attente.",
+    "viewProfile": "Voir le profil",
+    "completeProfile": "Completer le profil",
+    "profileMissingTitle": "Completer votre profil d'abord",
+    "profileMissingDescription": "Ajoutez les informations de livraison requises dans votre compte avant de confirmer cette commande.",
+    "fieldLabels": {
+      "first_name": "Prenom",
+      "last_name": "Nom",
+      "phone": "Telephone",
+      "address_line_1": "Adresse ligne 1",
+      "city": "Ville",
+      "postal_code": "Code postal",
+      "country": "Pays"
+    }
+  },
+  "productsPage": {
+    "eyebrowNew": "Nouveautes",
+    "eyebrowAll": "Produits",
+    "titleNew": "Dernieres sorties",
+    "titleAll": "Tous les produits",
+    "descriptionNew": "Explorez les derniers ajouts NOIR.",
+    "descriptionAll": "Parcourez tous les produits disponibles."
+  },
+  "collectionPage": {
+    "eyebrow": "Collection"
+  },
+  "productPage": {
+    "note1": "Coupe soignee et construction respirante.",
+    "note2": "Se combine bien avec des tons neutres.",
+    "note3": "Concu pour etre porte toute l'annee.",
+    "detailDispatchTitle": "Expedition",
+    "detailDispatchBody": "Envoi rapide avec suivi.",
+    "detailWearTitle": "Confort",
+    "detailWearBody": "Concu pour un usage quotidien.",
+    "detailStyleTitle": "Style",
+    "detailStyleBody": "Design minimal qui complete votre garde-robe.",
+    "newArrival": "Nouveau",
+    "categoryFallback": "Essentiels",
+    "productBlurb": "{name} est concu avec des lignes epurees.",
+    "stylingNotes": "Conseils de style",
+    "relatedTitle": "Pieces associees",
+    "relatedSubtitle": "Completez le look",
+    "relatedDescription": "Associez cet article avec des silhouettes proches.",
+    "relatedCore": "Essentiels"
+  },
+  "auth": {
+    "authError": "Authentification impossible. Reessayez.",
+    "checkEmail": "Verifiez votre e-mail pour la suite.",
+    "email": "E-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "password": "Mot de passe",
+    "signIn": "Se connecter",
+    "createAccount": "Creer un compte",
+    "newHere": "Nouveau ici ?",
+    "alreadyHave": "Vous avez deja un compte ?",
+    "createAccountLink": "Creer un compte",
+    "signInLink": "Se connecter"
+  },
+  "addToBag": {
+    "add": "Ajouter au panier",
+    "added": "Ajoute"
+  },
+  "search": {
+    "aria": "Ouvrir la recherche produits",
+    "title": "Rechercher des produits",
+    "description": "Trouvez des pieces par nom ou categorie.",
+    "placeholder": "Rechercher des produits",
+    "collectionFallback": "Collection",
+    "empty": "Aucun produit trouve."
+  },
+  "accountForm": {
+    "firstName": "Prenom",
+    "lastName": "Nom",
+    "email": "E-mail",
+    "phone": "Telephone",
+    "company": "Entreprise",
+    "optional": "Optionnel",
+    "address1": "Adresse ligne 1",
+    "address2": "Adresse ligne 2",
+    "city": "Ville",
+    "state": "Region",
+    "postalCode": "Code postal",
+    "country": "Pays",
+    "selectCountry": "Selectionnez un pays",
+    "deliveryNote": "Note de livraison",
+    "saved": "Profil enregistre",
+    "save": "Enregistrer le profil"
+  },
+  "collectionBanner": {
+    "empty": "Les collections apparaitront bientot."
+  },
+  "newsletter": {
+    "eyebrow": "Newsletter",
+    "title": "Restez informe",
+    "description": "Recevez les alertes de sorties.",
+    "placeholder": "Entrez votre e-mail",
+    "subscribe": "S'abonner"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "orders": [
+    {
+      "id": "order_338210fc-9953-40da-82fa-b5f9309ec96b",
+      "customer_email": "bechir.mejri@esprit.tn",
+      "customer_name": "bechir mejri",
+      "customer_phone": "+216 94105546",
+      "status": "pending",
+      "total": 780,
+      "amount": 780,
+      "items": [
+        {
+          "id": "3dcfa1d5-684e-44c5-8ccd-f5989e025dfe",
+          "name": "Noir Structured Cap",
+          "price": 65,
+          "quantity": 1
+        },
+        {
+          "id": "b7db216d-a11b-4b15-921c-5717b4e3aac0",
+          "name": "Raw Edge Sweatshirt",
+          "price": 165,
+          "quantity": 2
+        },
+        {
+          "id": "ce79393a-4c6d-4425-a299-72ea0b8de472",
+          "name": "Stealth Track Pants",
+          "price": 175,
+          "quantity": 1
+        },
+        {
+          "id": "1fe0340d-a7a8-4940-bcd0-3e0460bcb868",
+          "name": "Eclipse Zip Hoodie",
+          "price": 210,
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "email": "bechir.mejri@esprit.tn",
+        "first_name": "bechir",
+        "last_name": "mejri",
+        "phone": "+216 94105546",
+        "address_line_1": "manouba",
+        "city": "manouba",
+        "postal_code": "2010",
+        "country": "France"
+      },
+      "created_at": "2026-05-25T21:20:04.758Z",
+      "updated_at": "2026-05-25T21:20:04.758Z"
+    },
+    {
+      "id": "order_c5226086-2fee-4345-9533-3751faedb365",
+      "customer_email": "bechir.mejri@esprit.tn",
+      "customer_name": "bechir mejri",
+      "customer_phone": "+216 94105546",
+      "status": "pending",
+      "total": 210,
+      "amount": 210,
+      "items": [
+        {
+          "id": "1fe0340d-a7a8-4940-bcd0-3e0460bcb868",
+          "name": "Eclipse Zip Hoodie",
+          "price": 210,
+          "quantity": 1
+        }
+      ],
+      "shipping": {
+        "email": "bechir.mejri@esprit.tn",
+        "first_name": "bechir",
+        "last_name": "mejri",
+        "phone": "+216 94105546",
+        "address_line_1": "manouba",
+        "city": "manouba",
+        "postal_code": "2010",
+        "country": "France"
+      },
+      "created_at": "2026-05-25T20:21:41.157Z",
+      "updated_at": "2026-05-25T21:13:11.161Z"
+    }
+  ]
+}
